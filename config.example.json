@@ -1,0 +1,20 @@
+{
+  "language": "auto",
+  "minimizeToTray": true,
+  "appPaths": [],
+  "lastWorkflow": "",
+  "workflowApps": {},
+  "lastModel": "",
+  "models": [],
+  "services": [
+    {
+      "id": "comfyui",
+      "name": "ComfyUI",
+      "type": "comfyui",
+      "path": "",
+      "args": "",
+      "port": 8188,
+      "console": "minimized"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "id": "my-app",
+  "name": "My App",
+  "type": "command",
+  "start": "start.bat",
+  "stopScript": "",
+  "port": 8790,
+  "url": "",
+  "dependsOn": "comfyui",
+  "startTimeout": 120,
+  "console": "minimized"
+}
