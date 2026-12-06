@@ -2,9 +2,11 @@
 
 [English](README.md) · [简体中文](README.zh-CN.md) · **日本語**
 
+> **Early preview / 测试版**：まだ十分にテストされていない初期リリースです。問題があれば [Issues](https://github.com/Chrisjyo114514/ComfyLaunchPad/issues) で報告してください。
+
 **Windows 版 ComfyUI** のための小さなランチャーです。デスクトップのアイコンひとつで ComfyUI の起動・停止・Web 画面の表示ができ、**保存したワークフローを直接開けます**。ComfyUI に依存する他の Web アプリもまとめて扱えます。
 
-<!-- スクリーンショット：docs/screenshot.png -->
+![ComfyLaunchPad](docs/screenshot.png)
 
 ## 特長
 

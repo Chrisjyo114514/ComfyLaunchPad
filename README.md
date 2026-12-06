@@ -2,9 +2,11 @@
 
 **English** · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
+> **Early preview / 测试版** — this is an early release that has not been fully tested yet. Please report problems in [Issues](https://github.com/Chrisjyo114514/ComfyLaunchPad/issues).
+
 A small one-window launcher for **ComfyUI on Windows**. One desktop icon to start, stop and open ComfyUI, **jump straight into a saved workflow**, and run the companion web apps that depend on ComfyUI.
 
-<!-- screenshot: docs/screenshot.png -->
+![ComfyLaunchPad](docs/screenshot.png)
 
 ## Features
 

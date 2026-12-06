@@ -2,9 +2,11 @@
 
 [English](README.md) · **简体中文** · [日本語](README.ja.md)
 
+> **Early preview / 测试版**：这是早期版本，还没有经过完整测试。遇到问题欢迎在 [Issues](https://github.com/Chrisjyo114514/ComfyLaunchPad/issues) 反馈。
+
 一个给 **Windows 版 ComfyUI** 用的小启动器：桌面上一个图标，就能启动、停止、打开 ComfyUI，**直接进入保存好的工作流**，也能管理依赖 ComfyUI 的其他网页应用。
 
-<!-- 截图：docs/screenshot.png -->
+![ComfyLaunchPad](docs/screenshot.png)
 
 ## 功能
 
