@@ -15,7 +15,7 @@ param(
 
 $ErrorActionPreference = 'Continue'
 $AppName    = 'ComfyLaunchPad'
-$AppVersion = '0.3.0'
+$AppVersion = '0.3.1'
 $Here        = Split-Path -Parent $PSCommandPath
 $ConfigPath  = Join-Path $Here 'config.json'
 $ExamplePath = Join-Path $Here 'config.example.json'
@@ -1497,10 +1497,16 @@ $btnConfig = New-FlatButton (T 'Config') $C.Gray $ToolPanel
 $btnReload = New-FlatButton (T 'Reload') $C.Gray $ToolPanel
 $btnLogs   = New-FlatButton (T 'Logs')   $C.Gray $ToolPanel
 $toolButtons = @($btnFolder, $btnAddApp, $btnConfig, $btnReload, $btnLogs)
-$tw = [int]((488 - ($toolButtons.Count - 1) * 8) / $toolButtons.Count)
+# the first button ("ComfyUI folder…") has the longest label, so it gets more room
+$firstW = 116
+$tw = [int]((488 - $firstW - ($toolButtons.Count - 1) * 8) / ($toolButtons.Count - 1))
+$tx = 0
 for ($k = 0; $k -lt $toolButtons.Count; $k++) {
-    $toolButtons[$k].SetBounds(($k * ($tw + 8)), 0, $tw, 30)
+    $w = if ($k -eq 0) { $firstW } else { $tw }
+    $toolButtons[$k].SetBounds($tx, 0, $w, 30)
     $toolButtons[$k].Font = $UiFontS
+    $toolButtons[$k].AutoEllipsis = $true
+    $tx += $w + 8
 }
 
 $LogBox = New-Object System.Windows.Forms.TextBox
